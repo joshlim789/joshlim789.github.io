@@ -56,11 +56,11 @@
     "text": "Research Assistant May 2025 – present Duke University, Department of Statistical Science\n\n\nBiostatistician Dec 2025 – present UC San Diego School of Medicine\n\n\nBiostatistician May 2025 – present Duke University School of Medicine\n\n\nBiostatistician and Data Manager Jun 2024 – Mar 2025 Stanford University School of Medicine\n\n\nUndergraduate Researcher Feb 2023 – Jun 2024 Qing Zhou Research Group, UCLA\n\n\nBiostatistics Researcher Jun 2022 – May 2023 Stanford University School of Medicine"
   },
   {
-    "objectID": "research.html#working-papers",
-    "href": "research.html#working-papers",
+    "objectID": "research.html#submitted-and-working-papers",
+    "href": "research.html#submitted-and-working-papers",
     "title": "Research",
-    "section": "Working papers",
-    "text": "Working papers\n\nBayesian Treatment Imputation for CATE Estimation Under Missing Binary Treatments In preparation Lim, J. & Reiter, J. P.\nA fully Bayesian data augmentation Gibbs sampler that jointly updates a BART outcome model, a probit propensity model, and partially missing binary treatments in a single chain, propagating the parameter uncertainty that sequential multiple imputation discards.\n\n\nBayesian Causal Inference: A Practical Guide In preparation Lim, J. & Li, F. · for the Journal of Statistical Software\nIntroduces BayesCausal, an R package for Bayesian estimation of average and heterogeneous treatment effects under unconfoundedness, instrumental variables, and panel designs behind a single formula interface, with Stan/HMC posterior inference."
+    "section": "Submitted and working papers",
+    "text": "Submitted and working papers\n\nBayesian Imputation for Conditional Average Treatment Effect Estimation with Missing Binary Treatments Submitted Lim, J. & Reiter, J. P. · submitted to Computational Statistics & Data Analysis\nBOPT, a Gibbs sampler that jointly updates a BART outcome model, a probit propensity model, and models for missing covariates, imputing missing treatments, outcomes, and covariates in a single chain so that credible intervals for heterogeneous treatment effects reflect the uncertainty from the missing data.\narXiv:2612.04553 · Code\n\n\nBayesian Causal Inference: A Practical Guide In preparation Lim, J. & Li, F. · for the Journal of Statistical Software\nIntroduces BayesCausal, an R package for Bayesian estimation of average and heterogeneous treatment effects under unconfoundedness, instrumental variables, and panel designs behind a single formula interface, with Stan/HMC posterior inference."
   },
   {
     "objectID": "research.html#publications",
@@ -74,14 +74,14 @@
     "href": "research.html#conference-abstracts-and-presentations",
     "title": "Research",
     "section": "Conference abstracts and presentations",
-    "text": "Conference abstracts and presentations\n\nHeterogeneous treatment effect estimation with missing data Aug 2026 FutureBAProf Workshop, Tippie College of Business, University of Iowa · invited research pitch\n\n\nMaximizing the Conspicuity of CSF–Venous Fistulas on CT Myelography: Assessment of Contrast Density and Timing Effects Dec 2025 Radiological Society of North America Annual Meeting\n\n\nEnhancing Conspicuity of CSF–Venous Fistulas on CT Myelography: Assessment of Contrast Density and Timing Effects Jun 2025 2025 Intracranial Hypotension Conference\n\n\nAssociations of Air Pollution and Heat with Asthma Healthcare Visits in California Counties – An Ecological Study Mar 2025 Tirumalasetty, J., Lim, J., Eggert, L., Arroyo, A., & Nassikas, N. · AAAAI/WAO Joint Congress; published in Journal of Allergy and Clinical Immunology, 155(2 Suppl.), AB309\nDOI: 10.1016/j.jaci.2024.12.951\n\n\nThe Impact of Persistent Gastrointestinal Symptoms on Completion of Oral Immunotherapy in Clinical Trials Feb 2023 Lim, J., Cao, S., Chinthrajah, S., & Sindher, S. · AAAAI Annual Meeting; published in Journal of Allergy and Clinical Immunology, 151(2). Also presented at GA²LEN ANACARE GAFA, Sep 2022\nDOI: 10.1016/j.jaci.2022.12.110"
+    "text": "Conference abstracts and presentations\n\nBayesian Imputation for Conditional Average Treatment Effect Estimation with Missing Binary Treatments Feb 2027 American Causal Inference Conference (ACIC), Pittsburgh, PA · accepted talk\n\n\nHeterogeneous treatment effect estimation with missing data Aug 2026 FutureBAProf Workshop, Tippie College of Business, University of Iowa · invited research pitch\n\n\nMaximizing the Conspicuity of CSF–Venous Fistulas on CT Myelography: Assessment of Contrast Density and Timing Effects Dec 2025 Radiological Society of North America Annual Meeting\n\n\nEnhancing Conspicuity of CSF–Venous Fistulas on CT Myelography: Assessment of Contrast Density and Timing Effects Jun 2025 2025 Intracranial Hypotension Conference\n\n\nAssociations of Air Pollution and Heat with Asthma Healthcare Visits in California Counties – An Ecological Study Mar 2025 Tirumalasetty, J., Lim, J., Eggert, L., Arroyo, A., & Nassikas, N. · AAAAI/WAO Joint Congress; published in Journal of Allergy and Clinical Immunology, 155(2 Suppl.), AB309\nDOI: 10.1016/j.jaci.2024.12.951\n\n\nThe Impact of Persistent Gastrointestinal Symptoms on Completion of Oral Immunotherapy in Clinical Trials Feb 2023 Lim, J., Cao, S., Chinthrajah, S., & Sindher, S. · AAAAI Annual Meeting; published in Journal of Allergy and Clinical Immunology, 151(2). Also presented at GA²LEN ANACARE GAFA, Sep 2022\nDOI: 10.1016/j.jaci.2022.12.110"
   },
   {
     "objectID": "research.html#software",
     "href": "research.html#software",
     "title": "Research",
     "section": "Software",
-    "text": "Software\n\nBayesCausal R package Bayesian causal inference under unconfounded, instrumental variable, and panel designs\nOne formula interface across three identification settings, with structured priors, a selectable estimator, and Stan/HMC posterior inference. Manuscript in preparation for the Journal of Statistical Software."
+    "text": "Software\n\nbopt R code The BOPT Gibbs sampler for missing treatments, outcomes, and covariates\nCode for the sampler, with scripts that reproduce the simulations and data analysis in the paper. github.com/joshlim789/bopt\n\n\nBayesCausal R package Bayesian causal inference under unconfounded, instrumental variable, and panel designs\nOne formula interface across three identification settings, with structured priors, a selectable estimator, and Stan/HMC posterior inference. Manuscript in preparation for the Journal of Statistical Software."
   },
   {
     "objectID": "index.html",
@@ -123,7 +123,7 @@
     "href": "cv.html",
     "title": "Curriculum Vitae",
     "section": "",
-    "text": "Download PDF    Last updated August 2026.\n\n\nYour browser can’t display embedded PDFs. &lt;a href=\"files/Lim_Joshua_CV.pdf\"&gt;Download the CV instead&lt;/a&gt;."
+    "text": "Download PDF    Last updated December 2026.\n\n\nYour browser can’t display embedded PDFs. &lt;a href=\"files/Lim_Joshua_CV.pdf\"&gt;Download the CV instead&lt;/a&gt;."
   },
   {
     "objectID": "other.html",

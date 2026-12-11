@@ -38,8 +38,8 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-d166b450ba5a8e9f7a0ab969bf6592c1.css" rel="prefetch" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-12836577e825f44760bfe713b95aed4e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-4a900ffff4fc8f3870e0360cc7df7d1a.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-6ff2600fb06f0f199ae0941ed58aa07e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-14dfdb390c70873d801ac5ebc615c065.min.css" rel="prefetch" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -146,7 +146,7 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#positions" id="toc-positions" class="nav-link active" data-scroll-target="#positions">Positions</a></li>
-  <li><a href="#working-papers" id="toc-working-papers" class="nav-link" data-scroll-target="#working-papers">Working papers</a></li>
+  <li><a href="#submitted-and-working-papers" id="toc-submitted-and-working-papers" class="nav-link" data-scroll-target="#submitted-and-working-papers">Submitted and working papers</a></li>
   <li><a href="#publications" id="toc-publications" class="nav-link" data-scroll-target="#publications">Publications</a></li>
   <li><a href="#conference-abstracts-and-presentations" id="toc-conference-abstracts-and-presentations" class="nav-link" data-scroll-target="#conference-abstracts-and-presentations">Conference abstracts and presentations</a></li>
   <li><a href="#software" id="toc-software" class="nav-link" data-scroll-target="#software">Software</a></li>
@@ -198,11 +198,12 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </section>
-<section id="working-papers" class="level2">
-<h2 class="anchored" data-anchor-id="working-papers">Working papers</h2>
+<section id="submitted-and-working-papers" class="level2">
+<h2 class="anchored" data-anchor-id="submitted-and-working-papers">Submitted and working papers</h2>
 <div class="entry">
-<p><span class="entry-title">Bayesian Treatment Imputation for CATE Estimation Under Missing Binary Treatments</span> <span class="entry-date">In preparation</span> <span class="entry-meta"><strong>Lim, J.</strong> &amp; Reiter, J. P.</span></p>
-<p>A fully Bayesian data augmentation Gibbs sampler that jointly updates a BART outcome model, a probit propensity model, and partially missing binary treatments in a single chain, propagating the parameter uncertainty that sequential multiple imputation discards.</p>
+<p><span class="entry-title">Bayesian Imputation for Conditional Average Treatment Effect Estimation with Missing Binary Treatments</span> <span class="entry-date">Submitted</span> <span class="entry-meta"><strong>Lim, J.</strong> &amp; Reiter, J. P. · submitted to <em>Computational Statistics &amp; Data Analysis</em></span></p>
+<p>BOPT, a Gibbs sampler that jointly updates a BART outcome model, a probit propensity model, and models for missing covariates, imputing missing treatments, outcomes, and covariates in a single chain so that credible intervals for heterogeneous treatment effects reflect the uncertainty from the missing data.</p>
+<p><a href="https://arxiv.org/abs/2612.04553">arXiv:2612.04553</a> · <a href="https://github.com/joshlim789/bopt">Code</a></p>
 </div>
 <div class="entry">
 <p><span class="entry-title">Bayesian Causal Inference: A Practical Guide</span> <span class="entry-date">In preparation</span> <span class="entry-meta"><strong>Lim, J.</strong> &amp; Li, F. · for the <em>Journal of Statistical Software</em></span></p>
@@ -218,6 +219,9 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="conference-abstracts-and-presentations" class="level2">
 <h2 class="anchored" data-anchor-id="conference-abstracts-and-presentations">Conference abstracts and presentations</h2>
+<div class="entry">
+<p><span class="entry-title">Bayesian Imputation for Conditional Average Treatment Effect Estimation with Missing Binary Treatments</span> <span class="entry-date">Feb 2027</span> <span class="entry-meta">American Causal Inference Conference (ACIC), Pittsburgh, PA · accepted talk</span></p>
+</div>
 <div class="entry">
 <p><span class="entry-title">Heterogeneous treatment effect estimation with missing data</span> <span class="entry-date">Aug 2026</span> <span class="entry-meta">FutureBAProf Workshop, Tippie College of Business, University of Iowa · invited research pitch</span></p>
 </div>
@@ -238,6 +242,10 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="software" class="level2">
 <h2 class="anchored" data-anchor-id="software">Software</h2>
+<div class="entry">
+<p><span class="entry-title">bopt</span> <span class="entry-date">R code</span> <span class="entry-meta">The BOPT Gibbs sampler for missing treatments, outcomes, and covariates</span></p>
+<p>Code for the sampler, with scripts that reproduce the simulations and data analysis in the paper. <a href="https://github.com/joshlim789/bopt">github.com/joshlim789/bopt</a></p>
+</div>
 <div class="entry">
 <p><span class="entry-title">BayesCausal</span> <span class="entry-date">R package</span> <span class="entry-meta">Bayesian causal inference under unconfounded, instrumental variable, and panel designs</span></p>
 <p>One formula interface across three identification settings, with structured priors, a selectable estimator, and Stan/HMC posterior inference. Manuscript in preparation for the <em>Journal of Statistical Software</em>.</p>
