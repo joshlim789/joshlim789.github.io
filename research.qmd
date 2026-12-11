@@ -40,15 +40,18 @@ toc-title: "On this page"
 
 :::::
 
-## Working papers
+## Submitted and working papers
 
 ::: {.entry}
-[Bayesian Treatment Imputation for CATE Estimation Under Missing Binary Treatments]{.entry-title} [In preparation]{.entry-date}
-[**Lim, J.** & Reiter, J. P.]{.entry-meta}
+[Bayesian Imputation for Conditional Average Treatment Effect Estimation with Missing Binary Treatments]{.entry-title} [Submitted]{.entry-date}
+[**Lim, J.** & Reiter, J. P. · submitted to *Computational Statistics & Data Analysis*]{.entry-meta}
 
-A fully Bayesian data augmentation Gibbs sampler that jointly updates a BART outcome model, a
-probit propensity model, and partially missing binary treatments in a single chain, propagating
-the parameter uncertainty that sequential multiple imputation discards.
+BOPT, a Gibbs sampler that jointly updates a BART outcome model, a probit propensity model, and
+models for missing covariates, imputing missing treatments, outcomes, and covariates in a single
+chain so that credible intervals for heterogeneous treatment effects reflect the uncertainty from
+the missing data.
+
+[arXiv:2612.04553](https://arxiv.org/abs/2612.04553) · [Code](https://github.com/joshlim789/bopt)
 :::
 
 ::: {.entry}
@@ -70,6 +73,11 @@ single formula interface, with Stan/HMC posterior inference.
 :::
 
 ## Conference abstracts and presentations
+
+::: {.entry}
+[Bayesian Imputation for Conditional Average Treatment Effect Estimation with Missing Binary Treatments]{.entry-title} [Feb 2027]{.entry-date}
+[American Causal Inference Conference (ACIC), Pittsburgh, PA · accepted talk]{.entry-meta}
+:::
 
 ::: {.entry}
 [Heterogeneous treatment effect estimation with missing data]{.entry-title} [Aug 2026]{.entry-date}
@@ -101,6 +109,14 @@ single formula interface, with Stan/HMC posterior inference.
 :::
 
 ## Software
+
+::: {.entry}
+[bopt]{.entry-title} [R code]{.entry-date}
+[The BOPT Gibbs sampler for missing treatments, outcomes, and covariates]{.entry-meta}
+
+Code for the sampler, with scripts that reproduce the simulations and data analysis in the paper.
+[github.com/joshlim789/bopt](https://github.com/joshlim789/bopt)
+:::
 
 ::: {.entry}
 [BayesCausal]{.entry-title} [R package]{.entry-date}
